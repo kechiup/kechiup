@@ -5,5 +5,3 @@ eight my shoe now thats a Sickteen
 
 [strawpage](https://getogoro.straw.page) . [ata](https://makemeapromisehere2nite.atabook.org/) . [prns.cc](https://pronouns.cc/@getogoro)
 
-
-[apply for my DW perma team!](https://forms.gle/n7QqJuKDaZqgPFRJ8)
